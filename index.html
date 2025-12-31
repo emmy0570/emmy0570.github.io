@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Solomon Emmanuel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Personal Webpage</h1>
+        <p>Hello! My name is <strong>Solomon Emmanuel</strong></p>
+    </header>
+
+    <section class="profile">
+        <img src="images/profile.jpg" alt="My Profile Picture">
+        <h2>About Me</h2>
+        <p>
+            I am a student of Bowen University with a strong interest in Information Technology,
+            web development, and modern computing. I enjoy learning new technologies and
+            improving my digital skills.
+        </p>
+    </section>
+
+    <section class="details">
+        <h2>My Details</h2>
+        <ul>
+            <li><strong>Name:</strong> Solomon Emmanuel</li>
+            <li><strong>School:</strong> Bowen University</li>
+            <li><strong>Course:</strong> Information Technology</li>
+            <li><strong>Hobbies:</strong> Playing football, Reading, Learning Tech</li>
+        </ul>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <button onclick="showMessage()">Click Me</button>
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Solomon Emmanuel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.profile {
+    text-align: center;
+    padding: 20px;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #003366;
+}
+
+.details, .contact {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    backgroun…
+function showMessage() {
+    document.getElementById("message").innerHTML =
+        "Thank you for visiting my webpage! 😊";
+}
